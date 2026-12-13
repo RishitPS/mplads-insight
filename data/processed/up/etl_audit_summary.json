@@ -1,0 +1,39 @@
+{
+  "sanctioned": {
+    "source_path": "C:\\Users\\Rahul\\OneDrive\\Documents\\mplads-insight\\data\\raw\\up\\up_sanctioned.csv",
+    "raw_rows": 16765,
+    "clean_rows": 16764,
+    "unique_work_ids": 16764,
+    "work_id_match_rate": 1.0,
+    "reported_grand_total": 8754063335.45,
+    "computed_total": 8754063335.45,
+    "reconciliation_delta": 0.0,
+    "null_counts": {
+      "work_description": 27
+    }
+  },
+  "expenditure": {
+    "source_path": "C:\\Users\\Rahul\\OneDrive\\Documents\\mplads-insight\\data\\raw\\up\\up_expenditure.csv",
+    "raw_rows": 20227,
+    "clean_rows": 20226,
+    "unique_work_ids": 13859,
+    "work_id_match_rate": 1.0,
+    "reported_grand_total": 6896682480.47,
+    "computed_total": 6896682480.47,
+    "reconciliation_delta": 0.0,
+    "null_counts": {}
+  },
+  "work_audit": {
+    "total_rows": 16764,
+    "join_counts": {
+      "matched": 13859,
+      "sanctioned_only": 2905
+    },
+    "cost_overrun_count": 0
+  },
+  "artifacts": {
+    "sanctioned_parquet": "C:\\Users\\Rahul\\OneDrive\\Documents\\mplads-insight\\data\\processed\\up\\up_sanctioned_clean.parquet",
+    "expenditure_parquet": "C:\\Users\\Rahul\\OneDrive\\Documents\\mplads-insight\\data\\processed\\up\\up_expenditure_clean.parquet",
+    "work_audit_parquet": "C:\\Users\\Rahul\\OneDrive\\Documents\\mplads-insight\\data\\processed\\up\\up_work_audit.parquet"
+  }
+}
